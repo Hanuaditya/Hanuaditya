@@ -127,6 +127,9 @@
 ---
 
 <div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Architects+Daughter&weight=700&size=36&duration=3200&pause=1200&color=58A6FF&center=true&vCenter=true&width=640&height=55&lines=THANK+YOU+FOR+VISITING" alt="Thank you for visiting"/>
+  <br/>
   <sub>Open to Software Engineering & AI Systems roles · Let's build something that actually ships.</sub>
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,50:0d2137,100:0d1117&height=80&section=footer&animation=fadeIn" width="100%" alt="Footer"/>
+  <br/><br/>
+  <img src="https://capsule-render.vercel.app/api?type=shark&height=34&section=footer&reversal=false&color=0:1f6feb,50:58a6ff,100:0d2137" width="100%" alt="Footer"/>
 </div>
