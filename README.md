@@ -9,12 +9,10 @@
 <a href="https://portfolio-blue-delta-10.vercel.app">
   <img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
 </a>&nbsp;
-<!-- Add your LinkedIn URL here once ready:
-<a href="https://linkedin.com/in/YOUR-LINKEDIN-HANDLE">
+<a href="https://www.linkedin.com/in/hanuma-aditya-c-b104a8349/">
   <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>&nbsp;
--->
-<a href="mailto:hanu.adityal@gmail.com">
+<a href="mailto:hanu.aditya1@gmail.com">
   <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
 </a>&nbsp;
 <img src="https://komarev.com/ghpvc/?username=Hanuaditya&style=for-the-badge&color=0d2137&label=Profile+Views" alt="Profile Views"/>
@@ -37,9 +35,9 @@
 
 ### 🏆 Hackfest 2026 @ NMAMIT — 2nd Runner-Up (`₹30,000`)
 
-> 🥉 Shortlisted in the **Top 50 out of 750+ competing teams**  
-> ⚡ Built **[Unshell](https://github.com/Hanuaditya/unshell)** ([Live Demo](https://unshell-zeta.vercel.app)) — Autonomous AML & KYB Intelligence Graph — in **36 hours**  
-> 🔍 `LangGraph` · `FAISS` · `NetworkX` · `RapidFuzz` · `FastAPI` · `React` · `MongoDB Atlas`  
+> 🥉 Shortlisted in the **Top 50 out of 750+ competing teams**
+> ⚡ Built **[Unshell](https://github.com/Hanuaditya/unshell)** ([Live Demo](https://unshell-zeta.vercel.app)) — Autonomous AML & KYB Intelligence Graph — in **36 hours**
+> 🔍 `LangGraph` · `FAISS` · `NetworkX` · `RapidFuzz` · `FastAPI` · `React` · `MongoDB Atlas`
 > 🛡️ Grounding Firewall for evidence-backed corporate ownership graphs, circular loop detection & HITL SAR reporting
 
 ---
