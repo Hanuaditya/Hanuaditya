@@ -1,0 +1,38 @@
+name: Update GitHub Profile Trophies
+
+on:
+  schedule:
+    # Run once daily at midnight UTC
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generate dark trophy card
+        uses: soulteary/github-profile-trophy-action@v1.3.1
+        with:
+          options: 'username=${{ github.repository_owner }}&theme=tokyonight&no-bg=true&column=-1&margin-w=6&margin-h=6'
+          path: profile/trophy-dark.svg
+          token: ${{ secrets.PROFILE_STATS_TOKEN }}
+
+      - name: Generate light trophy card
+        uses: soulteary/github-profile-trophy-action@v1.3.1
+        with:
+          options: 'username=${{ github.repository_owner }}&theme=flat&no-bg=true&column=-1&margin-w=6&margin-h=6'
+          path: profile/trophy-light.svg
+          token: ${{ secrets.PROFILE_STATS_TOKEN }}
+
+      - name: Commit trophy cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile/trophy-dark.svg profile/trophy-light.svg
+          git commit -m "Update profile trophy SVGs" || exit 0
+          git push
