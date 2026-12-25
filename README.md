@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0d2137,100:1f6feb&height=140&section=header&text=Hanuma%20Aditya%20C&fontSize=42&fontColor=ffffff&fontAlignY=42&animation=fadeIn" width="100%" alt="Header"/>
+<img src="./profile/banner.png" width="100%" alt="Hanuma Aditya C — Full-Stack AI Engineer"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=720&lines=Full-Stack+AI+Engineer+%7C+Agentic+Systems+%7C+RAG+Architect;Building+autonomous+AI+platforms+that+ship+to+production;LangGraph+%C2%B7+FastAPI+%C2%B7+Next.js+%C2%B7+TypeScript+%C2%B7+AWS+%C2%B7+GCP;%F0%9F%8F%86+2nd+Runner-Up+%7C+Hackfest+2026+(%E2%82%B930%2C000+Prize)" alt="Typing SVG"/>
 
